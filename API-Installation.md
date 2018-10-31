@@ -16,6 +16,10 @@ for the admin server showing reports (and more in the future) - you'll be able t
 
 If you use https, you'll likely need certificates for these urls, although GHOSTS tries to ignore certs if possible.
 
+## Network
+
+Any in-game traffic on ports 80 and/or 443 must be allowed to the control server from the clients. Similar considerations may need to be made when using vtunnel, though this is only in cases where the firewall's default setup is extremely restrictive.
+
 ## Docker-Based Setup
 
 Containers are by far the easiest manner to manage and deploy the GHOSTS platform, and a simple dockerfile and compose file are included to get the system up and running quickly.
