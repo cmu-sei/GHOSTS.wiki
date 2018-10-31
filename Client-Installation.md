@@ -8,7 +8,8 @@ GHOSTS on Windows is a .NET Console application that orchestrates user behavior 
 /instance - generated files and information relative to this particular installed instance of ghosts is stored here. This folder should never be copied from one machine to another.
 /lib - third party libraries used by ghosts are stored here
 /logs - output logs for the installed instance (logs/app.log), and logs that are transferred to the server (logs/clientupdates.log).
-Client configuration
+
+## Initial client configuration
 
 ### These are configuration files to be concerned with:
 
