@@ -89,16 +89,31 @@ application.json
     }
 }
 
-
-
-Logging
-
+## Logging
 
 GHOSTS currently uses nlog for logging, and the default output level is fatal errors only. If further granularity is needed, a trace setting can invoked via:
 
+### nlog.config
 
+`
+<?xml version="1.0" encoding="utf-8" ?>
+<nlog xmlns="http://www.nlog-project.org/schemas/NLog.xsd"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <targets>
+    <target name="logfile" xsi:type="File" fileName="logs/app.log" layout="${Date}|${callsite}|${message}" archiveAboveSize ="5000000" maxArchiveFiles="2" />
+    <target name="clientupdates" xsi:type="File" fileName="logs/clientupdates.log" layout="${message}" archiveAboveSize ="5000000" maxArchiveFiles="2" />
+  </targets>
+  <rules>
+    <logger name="*" minlevel="Info" writeTo="logfile">
+      <filters>
+        <when condition="starts-with('${message}','HEALTH')" action="Ignore" />
+        <when condition="starts-with('${message}','TIMELINE')" action="Ignore" />
+      </filters>
+    </logger>
+    <logger name="HEALTH" minlevel="Trace" writeTo="clientupdates" />
+    <logger name="TIMELINE" minlevel="Trace" writeTo="clientupdates" />
+  </rules>
+</nlog>
+`
 
-nlog.config  Expand source
-
-
-DO NOT EDIT THE clientupdates target OR API UPDATES WILL FAIL.
+Please DO NOT EDIT the clientupdates target or API updates will fail.
