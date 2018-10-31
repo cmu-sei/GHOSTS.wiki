@@ -1,4 +1,4 @@
-[LOGO]
+![GHOSTS Logo](GHOSTS/img/ghosts-logo.jpg)
 
 1. API Installation
 2. Client Installation
