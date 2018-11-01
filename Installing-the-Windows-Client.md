@@ -1,19 +1,19 @@
-GHOSTS on Windows is a .NET Console application that orchestrates user behavior on client workstations - web browsing, command prompt, PowerShell, etc. Our team typically installs in an out-of-game-bounds directory (c:\ghosts\), where no injects will originate. This client has been tested on Win10 and Win7 boxes. It is recommended you verify one working client before deploying to multiple machines. You will need the base url from the API above for the client to communicate home.
+GHOSTS on Windows is a .NET Console application that orchestrates user behavior on client workstations - web browsing, command prompt, PowerShell, etc. Our team typically installs in an out-of-game-bounds directory (`c:\ghosts\`), where no injects will originate. This client has been tested on Win10 and Win7 boxes. It is recommended you verify one working client before deploying to multiple machines. You will need the base url from the API above for the client to communicate home.
 
 ## The client directory structure is:
 
-/config - all configuration files are stored here. Each is detailed below.
-/instance - generated files and information relative to this particular installed instance of ghosts is stored here. This folder should never be copied from one machine to another.
-/lib - third party libraries used by ghosts are stored here
-/logs - output logs for the installed instance (logs/app.log), and logs that are transferred to the server (logs/clientupdates.log).
+`/config` - all configuration files are stored here. Each is detailed below.
+`/instance` - generated files and information relative to this particular installed instance of ghosts is stored here. This folder should never be copied from one machine to another.
+`/lib` - third party libraries used by ghosts are stored here
+`/logs` - output logs for the installed instance (logs/app.log), and logs that are transferred to the server (`logs/clientupdates.log`).
 
 ## Initial client configuration
 
 ### These are configuration files to be concerned with:
 
-application.json 
+`application.json`
 
-{
+```{
     "IdEnabled": true, //enabled in order to command and control from api (C2) server
     "IdUrl": "http://yourapiurl.com/api/clientid", //url for API endpoint to get clientid
     "ClientResultsEnabled": true, //enabled to report results to C2
@@ -88,30 +88,32 @@ application.json
         "korea": ""
     }
 }
+```
 
 ## Logging
 
 GHOSTS currently uses nlog for logging, and the default output level is fatal errors only. If further granularity is needed, a trace setting can invoked via:
 
-### nlog.config
+### `nlog.config`
 
-`<?xml version="1.0" encoding="utf-8" ?>`
-`<nlog xmlns="http://www.nlog-project.org/schemas/NLog.xsd"`
-      `xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">`
-  `<targets>`
-    `<target name="logfile" xsi:type="File" fileName="logs/app.log" layout="${Date}|${callsite}|${message}" archiveAboveSize ="5000000" maxArchiveFiles="2" />`
-    `<target name="clientupdates" xsi:type="File" fileName="logs/clientupdates.log" layout="${message}" archiveAboveSize ="5000000" maxArchiveFiles="2" />`
-  `</targets>`
-  `<rules>`
-    `<logger name="*" minlevel="Info" writeTo="logfile">`
-      `<filters>`
-        `<when condition="starts-with('${message}','HEALTH')" action="Ignore" />`
-        `<when condition="starts-with('${message}','TIMELINE')" action="Ignore" />`
-      `</filters>`
-    `</logger>`
-    `<logger name="HEALTH" minlevel="Trace" writeTo="clientupdates" />`
-    `<logger name="TIMELINE" minlevel="Trace" writeTo="clientupdates" />`
-  `</rules>`
-`</nlog>`
+```<?xml version="1.0" encoding="utf-8" ?>
+<nlog xmlns="http://www.nlog-project.org/schemas/NLog.xsd"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <targets>
+    <target name="logfile" xsi:type="File" fileName="logs/app.log" layout="${Date}|${callsite}|${message}" archiveAboveSize ="5000000" maxArchiveFiles="2" />
+    <target name="clientupdates" xsi:type="File" fileName="logs/clientupdates.log" layout="${message}" archiveAboveSize ="5000000" maxArchiveFiles="2" />
+  </targets>
+  <rules>
+    <logger name="*" minlevel="Info" writeTo="logfile">
+      <filters>
+        <when condition="starts-with('${message}','HEALTH')" action="Ignore" />
+        <when condition="starts-with('${message}','TIMELINE')" action="Ignore" />
+      </filters>
+    </logger>
+    <logger name="HEALTH" minlevel="Trace" writeTo="clientupdates" />
+    <logger name="TIMELINE" minlevel="Trace" writeTo="clientupdates" />
+  </rules>`
+</nlog>
+```
 
 Please DO NOT EDIT the clientupdates target or API updates will fail.
