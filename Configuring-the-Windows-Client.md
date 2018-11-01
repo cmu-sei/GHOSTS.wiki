@@ -1,10 +1,91 @@
-## 
+## Config files
+
+All configuration files are stored in `/config` and are explained below.
+
+### application.json
+
+```{
+    "IdEnabled": true,                                                      //enabled in order to command and control from api (C2) server
+    "IdUrl": "http://yourapiurl.com/api/clientid",                          //url for API endpoint to get clientid
+    "ClientResultsEnabled": true,                                           //enabled to report results to C2
+    "ClientResultsUrl": "http://yourapiurl.com/api/clientresults",          //url for API endpoint to report results
+    "ClientResultsCycleSleep": 90,                                          //report results every x ms
+    "ClientUpdatesEnabled": true,                                           //enabled to get updates from C2
+    "ClientUpdatesUrl": "http://yourapiurl.com/api/clientupdates",          //url for API endpoint to get updates
+    "ClientUpdatesCycleSleep": 90,                                          //check for updates every x ms
+    "Survey": {                                                             //survey is a local report of processes running, etc.
+        "IsEnabled": true,                                                  //on/off
+        "Frequency": "once",                                                //how often to survey
+        "MaxAgeInHours": 168,                                               //how long to wait until new survey
+        "OutputFormat": "indent"                                            //compact/fancy(indent)
+    },
+    "HealthIsEnabled": true,                                                //enable local health checks
+    "HandlersIsEnabled": true,                                              //enable local timeline activity
+    "ChromeExtensions": "",                                                 //comma separated local extensions (used for injects in the past)
+    "FirefoxInstallLocation": "",                                           //geckodriver needs this for non-standard installs (is pesky)
+    "FirefoxMajorVersionMinimum": 48,                                       //geckodriver is picky about versions
+    "OfficeDocsMaxAgeInHours": 6,                                           //cleanup kills docs in the documents folder older than this setting
+    "Email": {
+        "RecipientsToMin": 1,
+        "RecipientsToMax": 3,
+        "RecipientsCcMin": 0,
+        "RecipientsCcMax": 2,
+        "RecipientsBccMin": 2,
+        "RecipientsBccMax": 2,
+        "RecipientsOutsideMin": 0,
+        "RecipientsOutsideMax": 1,
+        "SetAccountFromConfig": false,
+        "SetAccountFromLocal": false,
+        "SetForcedSendReceive": false,
+        "SaveToOutbox": false,
+        "EmailDomainSearchString": "Get-ADUser -filter * -searchbase \"CN=USERS,DC=JRSS,DC=GOV\" -properties UserPrincipalName | select -expand UserPrincipalName"
+    },
+    "Listener": {
+        "Port": 8443                                                        //local listener port on client to receive commands from C2 (C2 requires the same port number setting as the sender)
+    },
+    "EmailContent": {
+        "conflict_1_capital": "",
+        "conflict_1_name": "",
+        "conflict_1_peoples": "",
+        "conflict_1_president": "",
+        "localized_flashpoint_locale": "",
+        "friendly_nation_leader_lastname": "",
+        "friendly_nation_leader_name": "",
+        "friendly_nation_name": "",
+        "friendly_nation_peoples": "",
+        "commander_title": "",
+        "commander_name": "",
+        "commander_initials": "",
+        "commander_lastname": "",
+        "commander_email": "",
+        "commander_sub1": "",
+        "commander_sub2": "",
+        "us_president": "",
+        "iraq": "",
+        "iraqi": "",
+        "iran": "",
+        "iranian": "",
+        "china": "",
+        "chinese": "",
+        "russia": "",
+        "azerbaijan": "",
+        "turkish": "",
+        "turkey": "",
+        "pakistani": "",
+        "pakistan": "",
+        "palestinian": "",
+        "palestine": "",
+        "gaza": "",
+        "korea": ""
+    }
+}
+```
+
+### dictionary.json
 
 Dictionary is a straightforward word list used to generate text within random Word documents.
 
 
-
-dictionary.json  Expand source
 
 
 Email content is used to generate random email subject and bodies. Tags are substituted with values from the email settings in application.json above.
