@@ -3,11 +3,11 @@
 ## CLIENTS
 
 ### Clients aren't running	
-Is the ghosts exe...
+Is the ghosts executable...
 
 set to execute automatically when the machine restarts?
 
-if GPO is doing white-listing of what apps can run, is the ghosts.exe white-listed?
+if GPO is doing white-listing of what apps can run, is the `ghosts.exe` white-listed?
 
 ### Clients don't seem to be reporting in
 
