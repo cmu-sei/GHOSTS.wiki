@@ -5,7 +5,7 @@
 - [Installation: Windows Client](Installing-the-Windows-Client)
 - [Configuring Grafana Reporting](Configuring-Grafana-Reporting)
 - [Configuring the Windows Client](Configuring-the-Windows-Client)
-- [Administrators-FAQ](FAQ)
+- [Administrators FAQ](Administrators-FAQ)
 
 ### For Developers
 - [Contributing](about:blank)
