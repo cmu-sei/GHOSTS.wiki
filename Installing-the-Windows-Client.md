@@ -13,7 +13,7 @@ GHOSTS on Windows is a .NET Console application that orchestrates user behavior 
 
 `application.json`
 
-```json
+```javascript
 {
     "IdEnabled": true, //enabled in order to command and control from api (C2) server
     "IdUrl": "http://yourapiurl.com/api/clientid", //url for API endpoint to get clientid
