@@ -93,6 +93,12 @@ Dictionary is a straightforward word list used to generate text within random Wo
 ]
 ```
 
+## Email
+
+Using the Windows client email functions requires the use of [Redemption](http://www.dimastr.com/redemption/home.htm) which provides robust Outlook automation. 
+
+Once aquired, the full Redemption library of .dll files should be placed in `/libs`.
+
 ### email-content.csv
 
 Email content is used to generate random email subject and bodies. Tags are substituted with values from the email settings in application.json above.
