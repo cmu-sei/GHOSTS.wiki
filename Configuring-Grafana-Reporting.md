@@ -10,22 +10,21 @@ Now import the grafana json file in this repository. It creates the default GHOS
 
 ## What is the reporting tracking?
 
-SINGLE STATS
+#### Single Stats
 
 ```sql
-//NPCs : 
+-- NPCs : 
 select count(*) from machines;
-//NPC Activities: 
+-- NPC Activities: 
 select count(*) from historytimeline;
-//NPC Polling: 
+-- NPC Polling: 
 select count(*) from historymachine;
-//NPC Health Checks: 
+-- NPC Health Checks: 
 select count(*) from historyhealth;
 ```
+#### Last 24 Hours
 
-
-LAST 24 HOURS
-
+```sql
 select date_trunc('hour', createdutc) as "time", count(*) as timeline 
 from historytimeline where createdutc > now() - Interval '24 hour' 
 group by date_trunc('hour', createdutc) 
@@ -40,29 +39,30 @@ select date_trunc('hour', createdutc) as "time", count(*) as polls
 from historymachine where createdutc > now() - Interval '24 hour' 
 group by date_trunc('hour', createdutc) 
 order by date_trunc('hour', createdutc);
+```
 
+#### Timeline Activity
 
-
-TIMELINE ACTIVITY
-
+```sql
 select handler as "Handler", count(*) as "Executions", date_trunc('minute', createdutc) as "time"
 from historytimeline
 where $__timefilter(createdutc)
 group by handler, date_trunc('minute', createdutc) 
 order by date_trunc('minute', createdutc) ;
+```
 
-
-
-TIMELINE TOTALS
+#### Timeline Totals
 (as table, not time)
 
+```sql
 select handler as "Handler", count(*) as "Executions" from historytimeline group by handler;
+```
 
-
-
-LAST REPORTING
+#### Last Reporting
 (as table, not time)
 
+```sql
 select name as "Machine", 'UP' as "Status", lastreportedutc as "Time"
 from machines 
 order by lastreportedutc desc limit 8;
+```
