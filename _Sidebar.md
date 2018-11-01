@@ -1,11 +1,11 @@
 [Home](https://github.com/cmu-sei/GHOSTS/wiki)
 
 ### For Systems Engineers
-- [Installation: Server API](https://github.com/pydata/pandas/blob/master/doc/README.rst)
-- [Installation: Windows Client](/pydata/pandas/wiki/Sphinx-Nuances)
-- [Configuration: Grafana Reporting](about:blank)
-- [Configuration: Windows Client](about:blank)
-- [FAQ: Administrators](about:blank)
+- [Installation: Server API](Installing-the-Server-API)
+- [Installation: Windows Client](Installing-the-Windows-Client)
+- [Configuring Grafana Reporting](Configuring-Grafana-Reporting)
+- [Configuring the Windows Client](Configuring-the-Windows-Client)
+- [Administrators-FAQ](FAQ)
 
 ### For Developers
 - [Contributing](about:blank)
