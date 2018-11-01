@@ -1,3 +1,10 @@
 ![GHOSTS Logo](https://github.com/cmu-sei/GHOSTS/blob/master/img/ghosts-logo.jpg)
 
-GHOSTS is a framework for cyber exercise NPC automation.
+# GHOSTS is a framework for cyber exercise NPC automation.
+
+### For Systems Engineers
+- [Installation: Server API](Installing-the-Server-API)
+- [Installation: Windows Client](Installing-the-Windows-Client)
+- [Configuring Grafana Reporting](Configuring-Grafana-Reporting)
+- [Configuring the Windows Client](Configuring-the-Windows-Client)
+- [Administrators FAQ](Administrators-FAQ)
