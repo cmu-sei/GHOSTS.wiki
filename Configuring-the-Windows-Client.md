@@ -4,7 +4,8 @@ All configuration files are stored in `/config` and are explained below.
 
 ### application.json
 
-```{
+```javascript
+{
     "IdEnabled": true,                                                      //enabled in order to command and control from api (C2) server
     "IdUrl": "http://yourapiurl.com/api/clientid",                          //url for API endpoint to get clientid
     "ClientResultsEnabled": true,                                           //enabled to report results to C2
@@ -85,7 +86,8 @@ All configuration files are stored in `/config` and are explained below.
 
 Dictionary is a straightforward word list used to generate text within random Word documents.
 
-```[
+```javascript
+[
     "data",
     ...
 ]
@@ -115,7 +117,8 @@ Internal domain email addresses used to generate and send random messages.
 
 Health is the local checks a client undergoes periodically:
 
-```{
+```javascript
+{
     "Sleep": 600000,                //Sleep time between posting client results up to the API for each client.
     "CheckUrls": [                  //Urls that the client will GET request to confirm their internet connectivity
         "http://google.com",       
@@ -138,7 +141,8 @@ TimeLineEvents (Other examples)
 
 Command
 
-```{
+```javascript
+{
    "HandlerType": "Command",
    "Initial": "",
    "UtcTimeOn": "00:00:00",
@@ -170,7 +174,8 @@ Chrome
 
 We have to pass the browser window an initial value. If we don't want it to go anywhere at start, we could pass about:blank, otherwise we'd pass a url. These can be http or https.
 
-```{
+```javascript
+{
    "HandlerType": "BrowserChrome",
    "Initial": "http://google.com",
    "UtcTimeOn": "00:00:00",
@@ -192,7 +197,8 @@ We have to pass the browser window an initial value. If we don't want it to go a
 
 Excel, PowerPoint, Word
 
-```{
+```javascript
+{
    "HandlerType": "Word",
    "Initial": "",
    "UtcTimeOn": "00:00:00",
@@ -213,7 +219,8 @@ Excel, PowerPoint, Word
 
 For specific Timeline Events where the outcome is needed to be tracked, like for example, a client machine spawned inject, use a Trackable (via TrackableId in the following example):
 
-```{
+```javascript
+{
     "TimeLineHandlers": [
         {
             "HandlerType": "BrowserChrome",
