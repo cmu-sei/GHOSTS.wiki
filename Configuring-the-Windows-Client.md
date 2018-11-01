@@ -85,57 +85,60 @@ All configuration files are stored in `/config` and are explained below.
 
 Dictionary is a straightforward word list used to generate text within random Word documents.
 
+```[
+    "data",
+    ...
+]
+```
 
-
+### email-content.csv
 
 Email content is used to generate random email subject and bodies. Tags are substituted with values from the email settings in application.json above.
 
+```"7475"|"ESPINOSA"|"From: <commander_email/> \nSent:  Sunday, March 21, 2017 3:57 PM \nTo: 'ValmoroU@mail.mil'; Huma Abedin \nSubject: Espinosa Am I supposed to call her tomorrow? "
+"7477"|"LATIMES OP ED"|"From: <commander_sub1/> \nSent:  Monday, September 27, 2017 10:38 AM \nTo: \nSubject: Fw: LATimes op ed Attachments: 1ATimes - Why H. <commander_lastname/>
+```
 
-
-email-content.csv  Expand source
-
+### email-reply.csv
 
 Email reply contains short text strings used in random responses.
 
+### emails-domain.json
 
+Internal domain email addresses used to generate and send random messages.
 
-emails-domain.json are the internal domain email addresses used to generate and send random messages.
+### emails-outside.json 
 
+"Company external" emails (and are mocks of major government contractor companies).
 
-
-emails-outside.json are "company external" emails (and are mocks of major government contractor companies).
-
-
+### health.json
 
 Health is the local checks a client undergoes periodically:
 
-health.json  Expand source
+```{
+    "Sleep": 600000,                //Sleep time between posting client results up to the API for each client.
+    "CheckUrls": [                  //Urls that the client will GET request to confirm their internet connectivity
+        "http://google.com",       
+        "http://cmu.edu"
+    ]
+}
+```
 
+### timeline.json
 
+HandlerType: Command | BrowserChrome | Excel | PowerPoint | Word
 
+Initial: The initial command for a handler to execute. For a web browser, you might enter either a url or "about:blank".
 
-timeline.json  Expand source
-HandlerType
+UtcTimeOn | UtcTimeOff: "00:00:00": "24:00:00" to not shut off. Otherwise, enter an on and off time to simulate things like, office hours of 9-5, etc. There is 30 minutes of jitter plus or minus from the time entered.
 
-Command | BrowserChrome | Excel | PowerPoint | Word
-
-Initial
-
-The initial command for a handler to execute. For a web browser, you might enter either a url or "about:blank".
-
-UtcTimeOn | UtcTimeOff
-
-"00:00:00": "24:00:00" to not shut off. Otherwise, enter an on and off time to simulate things like, office hours of 9-5, etc. There is 30 minutes of jitter plus or minus from the time entered.
-
-Loop
-
-Set this to true in order to continue to execute this same command on a loop, false to execute something just one time.
+Loop: Set this to true in order to continue to execute this same command on a loop, false to execute something just one time.
 
 TimeLineEvents (Other examples)
 
 Command
 
-{
+```{
    "HandlerType": "Command",
    "Initial": "",
    "UtcTimeOn": "00:00:00",
@@ -150,14 +153,16 @@ Command
       }
    ]
 }
+```
+
 To access a network share file, the command might be: net use X:\\SERVER\Share
 
 To RDP to another machine: mstsc.exe {ConnectionFile | /v:ServerName[:Port]} [/console] [/f] [/w:Width/h:Height] 
 
-/v - specifies the remote computer and port (optional) you wish to connect to
-/console – connects to the console of a Windows Server 2003 based system
-/f – starts the remote desktop connection in full screen mode
-/w & /h – specifies the width and height of the remote desktop connection
+`/v` - specifies the remote computer and port (optional) you wish to connect to
+`/console` – connects to the console of a Windows Server 2003 based system
+`/f` – starts the remote desktop connection in full screen mode
+`/w & /h` – specifies the width and height of the remote desktop connection
 
 Actions can also be created for standard copy/move/deletion of files via their respective commands.
 
@@ -165,7 +170,7 @@ Chrome
 
 We have to pass the browser window an initial value. If we don't want it to go anywhere at start, we could pass about:blank, otherwise we'd pass a url. These can be http or https.
 
-{
+```{
    "HandlerType": "BrowserChrome",
    "Initial": "http://google.com",
    "UtcTimeOn": "00:00:00",
@@ -183,11 +188,11 @@ We have to pass the browser window an initial value. If we don't want it to go a
       }
    ]
 }
-
+```
 
 Excel, PowerPoint, Word
 
-{
+```{
    "HandlerType": "Word",
    "Initial": "",
    "UtcTimeOn": "00:00:00",
@@ -202,13 +207,13 @@ Excel, PowerPoint, Word
       }
    ]
 }
+```
 
-
-Trackables
+### Trackables
 
 For specific Timeline Events where the outcome is needed to be tracked, like for example, a client machine spawned inject, use a Trackable (via TrackableId in the following example):
 
-{
+```{
     "TimeLineHandlers": [
         {
             "HandlerType": "BrowserChrome",
@@ -254,15 +259,4 @@ For specific Timeline Events where the outcome is needed to be tracked, like for
         }
     ]
 }
-
-Sending ad-hoc commands directly to client via TCP port
-
-Use putty.exe to send tcp commands to individual machines on the port configured. The format of the command is the same as a timeline command with no returns. So to start a machine:
-
-{"HandlerType":"NpcSystem","Initial":"","UtcTimeOn":"00:00:00","UtcTimeOff":"24:00:00","Loop":"False","TimeLineEvents":[{"Command":"start","CommandArgs":[""],"DelayAfter":0,"DelayBefore":0}]}
-
-and to stop:
-
-{"HandlerType":"NpcSystem","Initial":"","UtcTimeOn":"00:00:00","UtcTimeOff":"24:00:00","Loop":"False","TimeLineEvents":[{"Command":"stop","CommandArgs":[""],"DelayAfter":0,"DelayBefore":0}]}
-
-
+```
