@@ -12,11 +12,16 @@ Now import the grafana json file in this repository. It creates the default GHOS
 
 SINGLE STATS
 
-NPCs : select count(*) from machines;
-NPC Activities: select count(*) from historytimeline;
-NPC Polling: select count(*) from historymachine;
-NPC Health Checks: select count(*) from historyhealth;
-
+```sql
+//NPCs : 
+select count(*) from machines;
+//NPC Activities: 
+select count(*) from historytimeline;
+//NPC Polling: 
+select count(*) from historymachine;
+//NPC Health Checks: 
+select count(*) from historyhealth;
+```
 
 
 LAST 24 HOURS
