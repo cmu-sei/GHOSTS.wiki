@@ -8,7 +8,7 @@
 - [Administrators FAQ](Administrators-FAQ)
 
 ### For Developers
-- [Contributing](about:blank)
+- [Contributing (wip)](about:blank)
 
 ### For maintainers
-- [Contributing](about:blank)
+- [Contributing (wip)](about:blank)
