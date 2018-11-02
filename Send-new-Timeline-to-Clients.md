@@ -25,7 +25,7 @@ There are two tables in the database to handle client updates:
 `machineupdates` has the following fields:
 
 |field   |?   |
-|---|---|
+|:---|:---|
 |id   |The unique id for this client update (generated)   |
 |machineid   |The id of the machine to update   |
 |type   |0 = timeline, 1 = health   |
