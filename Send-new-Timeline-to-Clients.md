@@ -1,12 +1,10 @@
-# Updating client timelines via the API
+## This is a temporary workaround until formally handled by the API
 
-## <span style="color:red">This is a temporary workaround until formally handled by the API</span>
-
-### First, we'll need to give our update an ID (this will be automated in the formal fix)
+#### First, we'll need to give our update an ID (this will be automated in the formal fix)
 
 In this example, we'll choose `99` as our Update ID
 
-### Second, we need to place our update on the server:
+#### Second, we need to place our update on the server:
 
 To create this update we ran the following commands:
 
@@ -17,7 +15,7 @@ touch updates/99/timeline.json
 ```
 and then we placed our appropriate json payload in the timeline.json file. This is the update that will be pushed to the clients we enter in the database record.
 
-### Third, we need to insert a record in the `machineupdates` database table 
+#### Third, we need to insert a record in the `machineupdates` database table 
 
 There are two tables in the database to handle client updates:
 
