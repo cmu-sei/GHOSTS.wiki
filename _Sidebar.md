@@ -5,6 +5,7 @@
 - [Installation: Windows Client](Installing-the-Windows-Client)
 - [Configuring Grafana Reporting](Configuring-Grafana-Reporting)
 - [Configuring the Windows Client](Configuring-the-Windows-Client)
+- [Configuring timeline handlers](Configuration:-Timeline-Handlers)
 - [Administrators FAQ](Administrators-FAQ)
 
 ### For Developers
