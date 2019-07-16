@@ -1,23 +1,23 @@
 ### Machines
 
-| field       | type   |
-|-----------------|--------|
-| id              | string |
-| name            | string |
-| fqdn            | string |
-| domain          | string |
-| host            | string |
-| resolvedhost    | string |
-| clientip        | string |
-| ipaddress       | string |
-| currentusername | string |
+| field           | type   | notes  |
+|-----------------|--------|--------|
+| id              | string | |
+| name            | string | |
+| fqdn            | string | |
+| domain          | string | |
+| host            | string | |
+| resolvedhost    | string | |
+| clientip        | string | ip from guest |
+| ipaddress       | string | ip received from api PoV |
+| currentusername | string | |
 
 ### HistoryTimeline
 
-| field       | type   |
-|------------|----------|
-| id         | int      |
-| createdutc | datetime |
-| type       | int      |
-| object     | text     |
-| machineid  | string   |
+| field           | type   | notes  |
+|-----------------|--------|--------|
+| id         | int      | |
+| createdutc | datetime | (without timezone) |
+| type       | int      | |
+| object     | text     | |
+| machineid  | string   | machines.id |
