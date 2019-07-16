@@ -1,3 +1,19 @@
+## Overview
+
+Clusters of tables around a subject might be:
+
+| cluster           | table   | notes |
+|-----------------|--------|--------|
+| users              | aspnet* | users, roles, etc. |
+| groups              | group* | for grouping machines together based on configurable values |
+| history              | history* | timeline, health, polling |
+| machines              | machines | info on every machine that has checked-in |
+| machine updates              | machineupdates | new timelines for sending down to clients |
+| survey              | survey* | client survey results |
+| trackables              | trackables | tracking ids for specific timeline events |
+| webhooks              | webhooks | webhook information |
+
+
 ### Machines
 
 | field           | type   | notes  |
