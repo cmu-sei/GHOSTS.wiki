@@ -13,6 +13,18 @@ Clusters of tables around a subject might be:
 | trackables              | trackables | tracking ids for specific timeline events |
 | webhooks              | webhooks | webhook information |
 
+### Surveys
+
+A survey has:
+* Interfaces
+   * InterfaceBindings
+* LocalUsers
+* Drives
+* Processes
+* EventLogs
+   * EventLogEntries
+* Ports
+
 
 ### Machines
 
