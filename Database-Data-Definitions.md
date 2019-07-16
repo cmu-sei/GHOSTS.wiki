@@ -21,3 +21,23 @@
 | type       | int      | |
 | object     | text     | |
 | machineid  | string   | machines.id |
+
+### handler types
+
+BrowserIE = 0,
+BrowserFirefox = 1,
+BrowserChrome = 2,
+Command = 3,
+Notepad = 4,
+Outlook = 5,
+Word = 6,
+Excel = 7,
+PowerPoint = 8,
+NpcSystem = 9,
+Reboot = 10,
+Curl = 11,
+Clicks = 12,
+Watcher = 19,
+LightWord = 31,
+LightExcel = 32,
+LightPowerPoint = 33
