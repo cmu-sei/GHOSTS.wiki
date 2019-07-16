@@ -38,8 +38,8 @@
 | NpcSystem  |  9 |  |
 | Reboot  |  10 |  |
 | Curl  |  11 |  |
-| Clicks  |  12v
-| Watcher  |  19 |  |
+| Clicks  |  12 |  |
+| Watcher  |  19 | aka filesystemwatcher |
 | LightWord  |  31 |  |
 | LightExcel  |  32 |  |
 | LightPowerPoint  |  33 |  |
