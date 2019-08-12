@@ -1,1 +1,1 @@
-TBD
+* Default client install now includes email content and reply files
