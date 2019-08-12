@@ -1,7 +1,7 @@
 [Home](https://github.com/cmu-sei/GHOSTS/wiki)
 
 ### Release Notes
-- [v2.6](GHOSTS-Release-Notes:-Version-2.6)
+- [v2.6](GHOSTS-Release-Notes---Version-2.6)
 
 ### For Systems Engineers
 - [Installation: Server API](Installing-the-Server-API)
