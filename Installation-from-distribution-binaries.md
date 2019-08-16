@@ -7,6 +7,12 @@ $ `docker-compose up -d`
 
 Once the command completes, if you open [http://localhost:5000/api/home](http://localhost:5000/api/home) in your browser, you should see the initial API page outlining the version of the install, and a few test machine entries. If this page renders, your API is up, running and available.
 
-### Client
+### Windows Client
+Your client Windows machine will need to have at least [Microsoft DotNet 4.7.x runtime installed](https://dotnet.microsoft.com/download/dotnet-framework/net47). Note that you only need the runtime, not the full SDK.
 
 Click [here to download the current client zip file](https://cmu.box.com/s/yciqakkc7vq2g62emuvnt7k3hx6bgqh0). Unzip to your client machine in a directory such as `c:\exercise\ghosts`. You will need to adjust configuration in ./config/application.json in order for your client to talk to your previously installed API server above.
+
+### Linux Client
+Your client linux machine will need to have the latest [Microsoft dotnetcore runtime](https://dotnet.microsoft.com/download) installed. Again, note that you only need the runtime installed, not the full SDK.
+
+Click [here to download the current linux client](https://cmu.box.com/s/5a14hejyimobortilxierppq6zr855kd) zip file. Unzip to a folder such as ~/ghosts for the user that you want GHOSTS to run as.
