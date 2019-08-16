@@ -5,5 +5,8 @@ Easy installation requires [Docker](https://docs.docker.com/install/) and [Docke
 
 $ `docker-compose up -d`
 
+Once the command completes, if you open [http://localhost:5000/api/home](http://localhost:5000/api/home) in your browser, you should see the initial API page outlining the version of the install, and a few test machine entries. If this page renders, your API is up, running and available.
+
 ### Client
 
+Click [here to download the current client zip file](https://cmu.box.com/s/yciqakkc7vq2g62emuvnt7k3hx6bgqh0). Unzip to your client machine in a directory such as `c:\exercise\ghosts`. You will need to adjust configuration in ./config/application.json in order for your client to talk to your previously installed API server above.
