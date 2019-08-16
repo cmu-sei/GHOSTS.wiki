@@ -7,6 +7,8 @@ $ `docker-compose up -d`
 
 Once the command completes, if you open [http://localhost:5000/api/home](http://localhost:5000/api/home) in your browser, you should see the initial API page outlining the version of the install, and a few test machine entries. If this page renders, your API is up, running and available.
 
+You will still need to setup Grafana as outlined [here](https://github.com/cmu-sei/GHOSTS/wiki/Configuring-Grafana-Reporting).
+
 ### Windows Client
 Your client Windows machine will need to have at least [Microsoft DotNet 4.7.x runtime installed](https://dotnet.microsoft.com/download/dotnet-framework/net47). Note that you only need the runtime, not the full SDK.
 
