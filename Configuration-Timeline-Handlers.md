@@ -13,7 +13,7 @@ Chrome supports the following TimeLineEvents.Commands:
 * **random**: Browses randomly from the list of urls you must supply in the CommandArgs.
 * **browse**: Browses to one url only. Typically used for one time events.
 * **download**: Once you have browsed to a page, use this to find and click on a link by it's xpath (supplied as CommandArgs[0]).
-* **type**: Once you have browsed to a page, use this to type into a text element by it's name (supplied as CommandArgs[0]).
+* **type**: Once you have browsed to a page, use this to type (supplied as CommandArgs[1]). into a text element by its name (supplied as CommandArgs[0]).
 * **click**: Once you have browsed to a page, use this to click a link by it's name (supplied as CommandArgs[0]).
 
 #### 2. BrowserFirefox
