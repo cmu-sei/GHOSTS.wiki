@@ -17,4 +17,4 @@ Click [here to download the current client zip file v2.5.7.0](https://cmu.box.co
 ### Linux Client
 Your client linux machine will need to have the latest [Microsoft dotnetcore runtime](https://dotnet.microsoft.com/download) installed. Again, note that you only need the runtime installed, not the full SDK.
 
-Click [here to download the current linux client](https://cmu.box.com/s/5a14hejyimobortilxierppq6zr855kd) zip file. Unzip to a folder such as ~/ghosts for the user that you want GHOSTS to run as.
+Click [here to download the current linux client](https://cmu.box.com/s/mjwp5ku5jpv0xhiui8xxqsdvsdjzbj0x) zip file (v2.6.0). Unzip to a folder such as ~/ghosts for the user that you want GHOSTS to run as.
