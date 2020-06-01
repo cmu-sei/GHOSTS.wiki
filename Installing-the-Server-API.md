@@ -22,11 +22,11 @@ Any in-game traffic on ports 80 and/or 443 must be allowed to the control server
 
 ## Docker-Based Setup
 
+Note: The following section is for building the code and containers from scratch and you will have had to have built the project first in order to then build the container. **If you simply want to deploy the necessary docker containers to run the API, skip to the [Installation from binaries page](https://github.com/cmu-sei/GHOSTS/wiki/Installation-from-distribution-binaries).**
+
 Containers are by far the easiest manner to manage and deploy the GHOSTS platform, and a simple dockerfile and compose file are included to get the system up and running quickly.
 
 Build the docker image for GHOSTS API via: 
-
-Note: You will have had to have built the project first in order to then build the container, if you simply want to deploy the necessary docker containers to run the API, skip to the [Installation from binaries page](https://github.com/cmu-sei/GHOSTS/wiki/Installation-from-distribution-binaries).
 
 `$ docker build . -t ghosts/api --no-cache -f dockerfile-api`
 Then stand up the entire stack via:
