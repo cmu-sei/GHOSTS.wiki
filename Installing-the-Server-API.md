@@ -26,6 +26,8 @@ Containers are by far the easiest manner to manage and deploy the GHOSTS platfor
 
 Build the docker image for GHOSTS API via: 
 
+(Note, you will have had to have built the project first in order to then build the container, if you simply want to deploy the necessary docker containers to run the API, skip to the [Installation from binaries page](https://github.com/cmu-sei/GHOSTS/wiki/Installation-from-distribution-binaries).
+
 `$ docker build . -t ghosts/api --no-cache -f dockerfile-api`
 Then stand up the entire stack via:
 
