@@ -6,7 +6,7 @@ Default login is admin/admin.
 
 First step is to setup a datasource named "ghosts" to the ghosts postgres database.
 
-Now import the grafana json file in this repository. It creates the default GHOSTS dashboard.
+Now import your choice of the `[grafana json files](https://github.com/cmu-sei/GHOSTS/tree/master/configuration/grafana)` in this repository. It creates the default GHOSTS dashboard.
 
 ## What is the reporting tracking?
 
