@@ -1,4 +1,4 @@
-![GHOSTS Logo](https://github.com/cmu-sei/GHOSTS/blob/master/src/img/ghosts-logo.jpg)
+![GHOSTS Logo](https://github.com/cmu-sei/GHOSTS/raw/master/assets/ghosts-logo.jpg)
 
 ## GHOSTS is a framework for cyber exercise NPC automation.
 
