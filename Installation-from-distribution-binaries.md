@@ -1,5 +1,7 @@
 This section details installation and configuration GHOSTS from pre-compiled binaries for both the server and client.
 
+### We are currently on v4 of both server (and API) and client. Hopefully this makes things more streamlined to get up and running quickly. V4 is not backwards compatible.
+
 ### Server
 Easy installation requires [Docker](https://docs.docker.com/install/) and [Docker Compose](https://docs.docker.com/compose/install/). Using [this docker-compose.yml file](https://github.com/cmu-sei/GHOSTS/blob/master/src/Ghosts.Api/Dockerfile), the required containers will be downloaded and configured automatically. The command to stand up the GHOSTS containers is simply (in the directory where you placed the docker-compose file:
 
@@ -12,7 +14,7 @@ You will still need to setup Grafana as outlined [here](https://github.com/cmu-s
 ### Windows Client
 Your client Windows machine will need to have at least [Microsoft DotNet 4.7.x runtime installed](https://dotnet.microsoft.com/download/dotnet-framework/net47). Note that you only need the runtime, not the full SDK.
 
-Click [here to download the current client zip file v3.0](https://cmu.box.com/s/wj6iz8240achwcjwze047ahx32oc31a7) ([or previous 2.6](https://cmu.box.com/s/airy9fwx7o6t5ldtmb2xdxggg0911s0f)). Unzip to your client machine in a directory such as `c:\exercise\ghosts`. You will need to adjust configuration in ./config/application.json in order for your client to talk to your previously installed API server above.
+Click [here to download the current client zip file v4.0](https://cmu.box.com/s/k6uecc7p6d6q3ue48vxg2kp3qv76njpk). Unzip to your client machine in a directory such as `c:\exercise\ghosts`. You will need to adjust configuration in ./config/application.json in order for your client to talk to your previously installed API server above.
 
 ### Linux Client
 Your client linux machine will need to have the latest [Microsoft dotnetcore runtime](https://dotnet.microsoft.com/download) installed. Again, note that you only need the runtime installed, not the full SDK.
