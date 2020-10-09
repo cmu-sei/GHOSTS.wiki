@@ -1,6 +1,7 @@
 [Home](https://github.com/cmu-sei/GHOSTS/wiki)
 
 ### For Systems Engineers
+- [Quick Install - Start Here](Installation-from-distribution-binaries)
 - [Installation: Server API](Installing-the-Server-API)
 - [Installation: Windows Client](Installing-the-Windows-Client)
 - [Configuring Grafana Reporting](Configuring-Grafana-Reporting)
