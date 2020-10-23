@@ -8,7 +8,7 @@ Installation should be done in the following order for simplicity:
 You will need at least one "in-exercise" url that clients can reach. We classify these type of endpoints as out of game in our ROE, and liken them to telemetry data that a product like Microsoft Office might use to inform the parent company with metadata about its product use.
 
 https://api.ghosts.app 
-we might use a url like this for clients to route to the API – Clients will use to report their status and get responses back from here
+we might use a url like this for clients to route to the API – Clients will use to report their status and get responses back from here, but it could also be a specific IP address as well.
 
 ## Network
 
