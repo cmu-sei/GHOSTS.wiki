@@ -20,14 +20,6 @@ Note: The following section is for building the code and containers from scratch
 
 Containers are by far the easiest manner to manage and deploy the GHOSTS platform, and a simple dockerfile and compose file are included to get the system up and running quickly.
 
-Build the docker image for GHOSTS API via: 
-
-`$ docker build . -t ghosts/api --no-cache -f dockerfile-api`
-Then stand up the entire stack via:
-
-`$ docker-compose -f compose-api.yml up`
-Pointing a browser at localhost/api/home – the stack should start normally.
-
 ## "From scratch" Setup (typically done on a single VM)
 
 ### Postgres
