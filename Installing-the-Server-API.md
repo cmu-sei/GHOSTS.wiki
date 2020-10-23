@@ -2,19 +2,13 @@ Installation should be done in the following order for simplicity:
 
 1. Postgres database 
 2. API 
-3. App or Grafana (recommended)
+3. Grafana
 4. Client(s) - verify one, then deploy the remainder
 
 You will need at least one "in-exercise" url that clients can reach. We classify these type of endpoints as out of game in our ROE, and liken them to telemetry data that a product like Microsoft Office might use to inform the parent company with metadata about its product use.
 
 https://api.ghosts.app 
 we might use a url like this for clients to route to the API – Clients will use to report their status and get responses back from here
-
-[OPTIONAL - replace with Grafana]
-https://admin.ghosts.app 
-for the admin server showing reports (and more in the future) - you'll be able to hit this in a browser and watch the system status over time 
-
-If you use https, you'll likely need certificates for these urls, although GHOSTS tries to ignore certs if possible.
 
 ## Network
 
