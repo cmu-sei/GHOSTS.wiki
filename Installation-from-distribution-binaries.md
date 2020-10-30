@@ -3,7 +3,7 @@ This section details installation and configuration GHOSTS from pre-compiled bin
 ### We are currently on v4 of both server (and API) and client. Hopefully this makes things more streamlined to get up and running quickly. V4 is not backwards compatible.
 
 ### Server
-Easy installation requires [Docker](https://docs.docker.com/install/) and [Docker Compose](https://docs.docker.com/compose/install/). Using [this docker-compose.yml file](https://github.com/cmu-sei/GHOSTS/blob/master/src/Ghosts.Api/Dockerfile), the required containers will be downloaded and configured automatically. The command to stand up the GHOSTS containers is simply (in the directory where you placed the docker-compose file:
+Easy installation requires [Docker](https://docs.docker.com/install/) and [Docker Compose](https://docs.docker.com/compose/install/). Using [this docker-compose.yml file](https://github.com/cmu-sei/GHOSTS/blob/master/src/Ghosts.Api/docker-compose.yml), the required containers will be downloaded and configured automatically. The command to stand up the GHOSTS containers is simply (in the directory where you placed the docker-compose file:
 
 $ `docker-compose up -d`
 
