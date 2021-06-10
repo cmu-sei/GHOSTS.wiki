@@ -14,7 +14,13 @@ You will still need to setup Grafana as outlined [here](https://github.com/cmu-s
 ### Windows Client
 Your client Windows machine will need to have at least [Microsoft DotNet 4.7.x runtime installed](https://dotnet.microsoft.com/download/dotnet-framework/net47). Note that you only need the runtime, not the full SDK.
 
-Click [here to download the current client zip file v4.0](https://cmu.box.com/s/k6uecc7p6d6q3ue48vxg2kp3qv76njpk). Unzip to your client machine in a directory such as `c:\exercise\ghosts`. You will need to adjust configuration in ./config/application.json in order for your client to talk to your previously installed API server above.
+If you are running Office x64, [you will need to use this client most likely, especially for Outlook](https://cmu.box.com/s/3vpo16sbm8dg52p4tn129h0l6rjj9iuz) as there are some fall-back problems in referenced libraries.
+
+Otherwise, [download the current 32-bit client zip file v4.0](https://cmu.box.com/s/k6uecc7p6d6q3ue48vxg2kp3qv76njpk).
+
+Note that Office 365 x64 falls back to 32-bit under the hood, so the latter client seems to work fine for those installations.
+
+Unzip to your client machine in a directory such as `c:\exercise\ghosts`. You will need to adjust configuration in ./config/application.json in order for your client to talk to your previously installed API server above.
 
 ### Linux Client
 Your client linux machine will need to have the latest [Microsoft dotnetcore runtime](https://dotnet.microsoft.com/download) installed. Again, note that you only need the runtime installed, not the full SDK.
