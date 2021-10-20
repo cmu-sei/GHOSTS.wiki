@@ -32,3 +32,9 @@ On send, the payload will be converted into correct json format:
 ```
 
 If the postback method is POST, the payload will be sent as the message body. If the postback method is get, the payload will be sent as part of the querystring value ?message=`payload`.
+
+The following events are reported via webhooks:
+
+1. Timeline delivered (with the timeline that was delivered as payload) to machine via API (original API posting of timeline only holds timeline in wait - client still must check-in in order for that timeline to be delivered)
+2. Machine requested updates ("checked in") from API
+3. Machine posted results to API
