@@ -20,4 +20,15 @@ Payloads can be any format — here is a sample:
 }
 ```
 
+On send, the payload will be converted into correct json format:
+
+```json
+{
+ "machine":"some_guid",
+ "created":"some_datetime",
+ "type":"some_message",
+ "payload":"some_payload"
+}
+```
+
 If the postback method is POST, the payload will be sent as the message body. If the postback method is get, the payload will be sent as part of the querystring value ?message=`payload`.
