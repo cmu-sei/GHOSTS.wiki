@@ -2,6 +2,8 @@
 
 ## GHOSTS is a framework for cyber exercise NPC automation.
 
+- [v6.0.0 BETA release notes](https://github.com/cmu-sei/GHOSTS/wiki/6.0.0-BETA-RELEASE-Notes)
+
 ### Quick Start
 - [Installation From Distribution Binaries - Start here 👻](https://github.com/cmu-sei/GHOSTS/wiki/Installation-from-distribution-binaries)
 
