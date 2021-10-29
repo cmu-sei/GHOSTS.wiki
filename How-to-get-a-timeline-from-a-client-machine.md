@@ -1,11 +1,11 @@
-The **MachineUpdates** endpoint sends a command for machine to perform, e.g. health or timeline updates, or post back current timeline:
+The **MachineUpdates** endpoint sends a command for machine to perform, e.g. health or timeline updates, or post back current timeline(s):
 
 ```
 POST
 ​/api​/machineupdates
 ```
 
-To have a client report back its current default timeline, use the following payload:
+To have a client report back all of its current timelines, use the following payload:
 
 ```json
 {
