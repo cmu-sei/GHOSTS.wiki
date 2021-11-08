@@ -23,6 +23,6 @@ Note that Office 365 x64 falls back to 32-bit under the hood, so the latter clie
 Unzip to your client machine in a directory such as `c:\exercise\ghosts`. You will need to adjust configuration in ./config/application.json in order for your client to talk to your previously installed API server above.
 
 ### Linux Client
-Your client linux machine will need to have the latest [Microsoft dotnetcore runtime](https://dotnet.microsoft.com/download) installed. Again, note that you only need the runtime installed, not the full SDK.
+Your client linux machine will need to have the latest [Microsoft dotnetcore runtime](https://dotnet.microsoft.com/download) installed (Note that for the GHOSTS client, there are versions for dotnercoreapp3.1 - this will eventually go away — and dotnet6.0, which is LTS and should stick around for a while). Again, note that you only need the runtime installed, not the full SDK.
 
 Click [here to download the current linux client (v3.0)](https://cmu.box.com/s/1696ptcmdsu36f0qicx100kkesf4t3gv) or the [Previous v2.6](https://cmu.box.com/s/mjwp5ku5jpv0xhiui8xxqsdvsdjzbj0x) zip file. Unzip to a folder such as ~/ghosts for the user that you want GHOSTS to run as.
