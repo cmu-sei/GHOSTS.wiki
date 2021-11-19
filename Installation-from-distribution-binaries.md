@@ -11,6 +11,8 @@ Once the command completes, if you open [http://localhost:5000/api/home](http://
 
 You will still need to setup Grafana as outlined [here](https://github.com/cmu-sei/GHOSTS/wiki/Configuring-Grafana-Reporting). Beware that you must often `chown` the host location of the container as listed in the docker-compose file or the container will just continually restart in error due to insufficient permissions.
 
+For those of you installing on bare metal, the latest zip of the API [is here](https://cmu.box.com/s/gz62rltw8ajkhomt3c2kvbtpw56yikd1). You'll need version 6.0 of the dotnet framework.
+
 ### Windows Client
 Your client Windows machine will need to have at least [Microsoft DotNet 4.7.x runtime installed](https://dotnet.microsoft.com/download/dotnet-framework/net47). Note that you only need the runtime, not the full SDK.
 
