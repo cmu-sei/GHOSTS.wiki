@@ -34,3 +34,5 @@ Unzip to your client machine in a directory such as `c:\exercise\ghosts`. You wi
 Your client Linux machine will need to have the latest [Microsoft dotnetcore runtime](https://dotnet.microsoft.com/download) installed (Note that for the GHOSTS client, there are versions for dotnercoreapp3.1 - this will eventually go away — and dotnet6.0, which is LTS and should stick around for a while). Again, note that you only need the runtime installed, not the full SDK.
 
 Click [here to download the current Linux client (v3.0)](https://cmu.box.com/s/1696ptcmdsu36f0qicx100kkesf4t3gv) or the [Previous v2.6](https://cmu.box.com/s/mjwp5ku5jpv0xhiui8xxqsdvsdjzbj0x) zip file. Unzip to a folder such as ~/ghosts for the user that you want GHOSTS to run as.
+
+Note that on Linux machines running the client as root and utilizing web browsing may result in failures due to Gecko/Chromedriver issues with displays. The GHOSTS client should typically be run as a user, and not as root.
