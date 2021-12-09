@@ -1,6 +1,6 @@
 This section details the installation and configuration of GHOSTS from precompiled binaries for both the server and client.
 
-### We are currently on v4 of both server (and API) and client. Hopefully, this makes things more streamlined to get up and running quickly. V4 is not backward compatible.
+### We are currently on v4/5 of the server API and client. Hopefully, this makes things more streamlined to get up and running quickly. V4 is not backward compatible with previous versions.
 
 [V6](https://github.com/cmu-sei/GHOSTS/wiki/6.0.0-BETA-RELEASE-Notes) is coming soon. V6 is backward compatible with V4, but adds significant improvements and new capabilities.
 
