@@ -20,7 +20,7 @@ For those installing on bare metal, a Postgresql server is required for the data
 
 ## GHOSTS Clients
 
-For any of the clients utilizing the browser, an automation driver is necessary to be included into the same folder as the GHOSTS binary. For Firefox, [download the appropriate Geckodriver for your version of the browser here](https://github.com/mozilla/geckodriver/releases). For Chrome, [download the appropriate Chromedriver for your version of the browser here](https://chromedriver.chromium.org/downloads).
+For any of the clients utilizing the browser, an automation driver is necessary to be included into the same folder as the GHOSTS binary. For Firefox, [download the appropriate 🦎&nbsp; Geckodriver for your version of the browser here](https://github.com/mozilla/geckodriver/releases). For Chrome, [download the appropriate Chromedriver for your version of the browser here](https://chromedriver.chromium.org/downloads).
 
 ### Windows Client
 
@@ -29,8 +29,6 @@ For any of the clients utilizing the browser, an automation driver is necessary 
 * If you are running Office x64, [you will most likely need to use this client, especially for Outlook](https://cmu.box.com/s/3vpo16sbm8dg52p4tn129h0l6rjj9iuz) as there are some fall-back problems in referenced libraries.
 
 * Otherwise, [download the current 32-bit client zip file v4.0](https://cmu.box.com/s/k6uecc7p6d6q3ue48vxg2kp3qv76njpk).
-
-    Note that Office 365 x64 falls back to 32-bit under the hood, so the latter client seems to work fine for those installations.
 
     Unzip to your client machine in a directory such as `c:\exercise\ghosts`. You will need to adjust configuration in `config/application.json` in order for your client to talk to your already installed API server above.
 
