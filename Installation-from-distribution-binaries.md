@@ -2,7 +2,7 @@ This section details the installation and configuration of GHOSTS from precompil
 
 ---
 
-🎉&nbsp; [V6 is coming soon](https://github.com/cmu-sei/GHOSTS/wiki/6.0.0-BETA-RELEASE-Notes), and is backward compatible with V4, but adds significant improvements and new capabilities.
+🎉&nbsp; [These instructions are related to V6](https://github.com/cmu-sei/GHOSTS/wiki/6.0.0-BETA-RELEASE-Notes), which adds significant improvements and new capabilities.
 
 ---
 
@@ -20,15 +20,15 @@ For those installing on bare metal, a Postgresql server is required for the data
 
 ## GHOSTS Clients
 
-For any of the clients utilizing the browser, an automation driver is necessary to be included into the same folder as the GHOSTS binary. For Firefox, [download the appropriate 🦎&nbsp; Geckodriver for your version of the browser here](https://github.com/mozilla/geckodriver/releases). For Chrome, [download the appropriate Chromedriver for your version of the browser here](https://chromedriver.chromium.org/downloads).
+For any of the clients utilizing the browser, an automation driver is necessary to be included in the same folder as the GHOSTS binary. For Firefox, [download the appropriate 🦎&nbsp; Geckodriver for your version of the browser here](https://github.com/mozilla/geckodriver/releases). For Chrome, [download the appropriate Chromedriver for your version of the browser here](https://chromedriver.chromium.org/downloads).
 
 ### Windows Client
 
 * Your client Windows machine will need to have (at least) the [Microsoft DotNet 4.6.1 runtime installed](https://dotnet.microsoft.com/download/dotnet-framework/net47). Again, note that you only need the runtime, not the full SDK.
 
-* If you are running Office x64, [you will most likely need to use this client, especially for Outlook](https://cmu.box.com/s/3vpo16sbm8dg52p4tn129h0l6rjj9iuz) as there are some fall-back problems in referenced libraries.
+* [Win x64 (for use with Office x64)](https://cmu.box.com/s/ial949t31r0cuk2gdbrc3zrxc7vm4iwx) as there are some fall-back problems in referenced libraries.
 
-* Otherwise, [download the current 32-bit client zip file v4.0](https://cmu.box.com/s/k6uecc7p6d6q3ue48vxg2kp3qv76njpk).
+* [Win x32](https://cmu.box.com/s/spxc35i8jq9og08bph5z3y52hswp2j14).
 
     Unzip to your client machine in a directory such as `c:\exercise\ghosts`. You will need to adjust configuration in `config/application.json` in order for your client to talk to your already installed API server above.
 
@@ -36,6 +36,6 @@ For any of the clients utilizing the browser, an automation driver is necessary 
 
 * Your client Linux machine will need to have the latest [Microsoft dotnetcore runtime](https://dotnet.microsoft.com/download) installed (Note that for the GHOSTS client, there are versions for dotnercoreapp3.1 - this will eventually go away — and dotnet6.0, which is LTS and should stick around for a while). Again, note that you only need the runtime installed, not the full SDK.
 
-* [Download the current Linux client (v3.0)](https://cmu.box.com/s/1696ptcmdsu36f0qicx100kkesf4t3gv) or the [Previous v2.6](https://cmu.box.com/s/mjwp5ku5jpv0xhiui8xxqsdvsdjzbj0x) zip file. Unzip to a folder such as ~/ghosts for the user that you want GHOSTS to run as.
+* [Download the current Linux client](https://cmu.box.com/s/coqflf6wlm96zvgd5fqlnnfug2xjozma) zip file. Unzip to a folder such as ~/ghosts for the user that you want GHOSTS to run as.
 
     Note that on Linux machines running the client as root and utilizing web browsing may result in failures due to Gecko/Chromedriver display issues. The GHOSTS client should typically be run as a user, and not as root.
