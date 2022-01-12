@@ -18,6 +18,20 @@ Once the command completes, if you open [http://localhost:5000/api/home](http://
 
 For those installing on bare metal, a Postgresql server is required for the database backend. [Then you'll need version 6.0 of the dotnet framework runtime](https://dotnet.microsoft.com/download). Then install [the latest zip of the GHOSTS API](https://cmu.box.com/s/gz62rltw8ajkhomt3c2kvbtpw56yikd1).
 
+The API generally has good defaults to get you up and running quickly, but there are some considerations in the appconfig.json file:
+
+```json
+    "ClientSettings": {
+        "OfflineAfterMinutes": 30, ...
+```
+
+"MatchMachinesBy": null,
+Can be fqdn|host|resolvedhost|null - null tells the API to match incoming requests with machine records by the machine name. For installations where multiple domains are reporting into the same API, you probably want to use "fqdn" in order to avoid machines being duplicated.
+
+"QueueSyncDelayInSeconds": 10,
+"NotificationsQueueSyncDelayInSeconds": 10,
+This is how often the synch job runs. Incoming machine requests are not real-time in order to best bundle like records together.
+
 ## GHOSTS Clients
 
 For any of the clients utilizing the browser, an automation driver is necessary to be included in the same folder as the GHOSTS binary. For Firefox, [download the appropriate 🦎&nbsp; Geckodriver for your version of the browser here](https://github.com/mozilla/geckodriver/releases). For Chrome, [download the appropriate Chromedriver for your version of the browser here](https://chromedriver.chromium.org/downloads).
