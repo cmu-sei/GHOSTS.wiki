@@ -40,9 +40,9 @@ For any of the clients utilizing the browser, an automation driver is necessary 
 
 * Your client Windows machine will need to have (at least) the [Microsoft DotNet 4.6.1 runtime installed](https://dotnet.microsoft.com/download/dotnet-framework/net47). Again, note that you only need the runtime, not the full SDK.
 
-* [Win x64 (for use with Office x64)](https://cmu.box.com/s/ial949t31r0cuk2gdbrc3zrxc7vm4iwx) as there are some fall-back problems in referenced libraries.
+* [Download Win x64 (for use with Office x64)](https://cmu.box.com/s/cej7exfzmbwh3c78djw4tmgfu3ryuabm) as there are some fall-back problems in referenced libraries.
 
-* [Win x32](https://cmu.box.com/s/spxc35i8jq9og08bph5z3y52hswp2j14).
+* [Download Win x32](https://cmu.box.com/s/dkwtsdt5ipu009r2qkfzthzqvawv5ipj).
 
     Unzip to your client machine in a directory such as `c:\exercise\ghosts`. You will need to adjust configuration in `config/application.json` in order for your client to talk to your already installed API server above.
 
