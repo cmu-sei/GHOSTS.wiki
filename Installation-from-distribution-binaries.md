@@ -40,7 +40,7 @@ For any of the clients utilizing the browser, an automation driver is necessary 
 
 * Your client Windows machine will need to have (at least) the [Microsoft DotNet 4.6.1 runtime installed](https://dotnet.microsoft.com/download/dotnet-framework/net47). Again, note that you only need the runtime, not the full SDK.
 
-* [Download Win x64 (for use with Office x64)](https://cmu.box.com/s/cej7exfzmbwh3c78djw4tmgfu3ryuabm) as there are some fall-back problems in referenced libraries.
+* [Download Win x64 (for use with Office x64)](https://cmu.box.com/s/cej7exfzmbwh3c78djw4tmgfu3ryuabm).
 
 * [Download Win x32](https://cmu.box.com/s/dkwtsdt5ipu009r2qkfzthzqvawv5ipj).
 
