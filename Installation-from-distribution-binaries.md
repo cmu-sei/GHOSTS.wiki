@@ -48,7 +48,7 @@ For any of the clients utilizing the browser, an automation driver is necessary 
 
 ### Linux Client
 
-* Your client Linux machine will need to have the latest [Microsoft dotnetcore runtime](https://dotnet.microsoft.com/download) installed (Note that for the GHOSTS client, there are versions for dotnercoreapp3.1 - this will eventually go away — and dotnet6.0, which is LTS and should stick around for a while). Again, note that you only need the runtime installed, not the full SDK.
+* Your client Linux machine will need to have the latest [Microsoft dotnetcore runtime](https://dotnet.microsoft.com/download) installed (Note that for the GHOSTS client, there are versions for dotnetcoreapp3.1 - this will eventually go away — and dotnet6.0, which is LTS and should stick around for a while). Again, note that you only need the runtime installed, not the full SDK.
 
 * [Download the current Linux client](https://cmu.box.com/s/coqflf6wlm96zvgd5fqlnnfug2xjozma) zip file. Unzip to a folder such as ~/ghosts for the user that you want GHOSTS to run as.
 
