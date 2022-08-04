@@ -2,7 +2,9 @@ This section details the installation and configuration of GHOSTS from precompil
 
 ---
 
-🎉&nbsp; [These instructions are related to V6](https://github.com/cmu-sei/GHOSTS/wiki/v6.0.0-RELEASE-Notes), which adds significant improvements and new capabilities. [Previous downloads are available here](https://github.com/cmu-sei/GHOSTS/wiki/Previous-Downloads).
+🎉&nbsp; [These instructions are related to V6.1](https://github.com/cmu-sei/GHOSTS/wiki/v6.1.0-RELEASE-Notes). 
+
+[Previous downloads are available here](https://github.com/cmu-sei/GHOSTS/wiki/Previous-Downloads).
 
 ---
 
