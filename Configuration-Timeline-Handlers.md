@@ -1,6 +1,6 @@
 There are handlers within the GHOSTS clients to facilitate a wide-array of user activities. 
 
-There are many sample timelines available in the [master repo - under the Client](https://github.com/cmu-sei/GHOSTS/tree/master/Ghosts.Client/Sample%20Timelines).
+There are many sample timelines available in the [master repo - under the Client](https://github.com/cmu-sei/GHOSTS/tree/master/src/Ghosts.Client/Sample%20Timelines).
 
 ### Windows
 
