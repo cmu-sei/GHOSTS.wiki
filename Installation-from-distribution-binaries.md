@@ -2,10 +2,6 @@ This section details the installation and configuration of GHOSTS from precompil
 
 ---
 
-🎉&nbsp; [These instructions are related to V6.1](https://github.com/cmu-sei/GHOSTS/wiki/v6.1.0-RELEASE-Notes). [Previous downloads are available here](https://github.com/cmu-sei/GHOSTS/wiki/Previous-Downloads).
-
----
-
 ## GHOSTS API Server
 
 Easy installation requires 🐳 &nbsp; [Docker](https://docs.docker.com/install/) and [Docker Compose](https://docs.docker.com/compose/install/). Using [this docker-compose.yml file](https://github.com/cmu-sei/GHOSTS/blob/master/src/Ghosts.Api/docker-compose.yml), the required containers will be downloaded and configured automatically. The command to stand up the GHOSTS containers is simply (in the directory where you placed the docker-compose file:
