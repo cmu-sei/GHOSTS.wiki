@@ -8,4 +8,4 @@
 - [Configuring Grafana Reporting](Configuring-Grafana-Reporting)
 - [Configuring the Windows Client](Configuring-the-Windows-Client)
 - [Configuring Timeline Handlers](Configuration-Timeline-Handlers)
-- [Administrators FAQ](Administrators-FAQ)
+- [Troubleshooting FAQ](Troubleshooting-FAQ)
