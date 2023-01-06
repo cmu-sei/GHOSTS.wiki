@@ -26,11 +26,11 @@
 
 > Can I reset a client on a box?
 
-Yes, launching a new instance of Ghosts kills the previous one and all associated tasks from the timeline (any instances of Word, PowerShell, etc.). Only one instance of Ghosts will be running on a client box at any time.
+- Yes, launching a new instance of Ghosts kills the previous one and all associated tasks from the timeline (any instances of Word, PowerShell, etc.). Only one instance of Ghosts will be running on a client box at any time.
 
 > What is the easiest way to determine the running version of the client?
 
-`ghosts.exe --version`
+- run the version flag: `ghosts.exe --version`
 
 ## API
 
