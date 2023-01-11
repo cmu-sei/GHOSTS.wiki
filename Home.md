@@ -2,12 +2,6 @@
 
 ## GHOSTS is a framework for cyber exercise NPC automation.
 
-### Quick Start
-* 👻 &nbsp;[Installation From Distribution Binaries - Start here](https://github.com/cmu-sei/GHOSTS/wiki/Installation-from-distribution-binaries)
+[Installation From Distribution Binaries - Start here](https://github.com/cmu-sei/GHOSTS/wiki/Installation-from-distribution-binaries)
 
-### In-depth guides
-* [Installation: Server API](Installing-the-Server-API)
-* [Installation: Windows Client](Installing-the-Windows-Client)
-* [Configuring Grafana Reporting](Configuring-Grafana-Reporting)
-* [Configuring the Windows Client](Configuring-the-Windows-Client)
-* [Administrators FAQ](Administrators-FAQ)
+Help is moving here: [https://cmu-sei.github.io/GHOSTS/](https://cmu-sei.github.io/GHOSTS/)
